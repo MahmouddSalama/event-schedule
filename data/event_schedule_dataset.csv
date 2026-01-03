@@ -1,0 +1,201 @@
+Event_ID,Event_Type,Budget (SAR),Number_of_Attendees,Event_Location,Event_Duration (hours),Setup_Time (hours),Event_Purpose,Catering_Required,Tech_Requirements,Audience_Type,Season,Previous_Event_Time (hours),Venue_Size (sqm),Event_Date
+1,Networking Event,50982,4702,Mecca,10,2,Business Networking,No,High,Mixed,Winter,10,1815,2025-08-01 13:21:08
+2,Networking Event,11643,1093,Dammam,4,6,Education,No,Medium,Families,Summer,6,7074,2025-08-23 01:01:55
+3,Wedding,37785,3411,Riyadh,6,4,Celebration,Yes,Medium,Public,Winter,12,7669,2025-06-29 05:56:06
+4,Seminar,181915,3030,Dammam,11,2,Showcase,No,Low,Public,Winter,6,2032,2025-10-29 13:03:37
+5,Wedding,16697,3129,Medina,6,5,Celebration,Yes,High,Mixed,Fall,11,7288,2025-01-09 08:54:55
+6,Conference,122987,2499,Riyadh,11,1,Community Engagement,No,Medium,Professionals,Winter,9,6849,2025-05-06 14:02:31
+7,Conference,293328,4672,Abha,12,6,Business Networking,No,Medium,Public,Winter,1,5917,2025-05-26 02:47:12
+8,Festival,196514,4502,Tabuk,1,5,Business Networking,Yes,Medium,Families,Winter,8,2154,2025-02-20 12:35:30
+9,Networking Event,179281,4843,Riyadh,5,4,Community Engagement,Yes,Medium,Families,Summer,7,9561,2025-06-23 16:20:03
+10,Concert,71957,4370,Dammam,12,5,Business Networking,No,Medium,Mixed,Fall,1,7036,2025-10-09 17:28:19
+11,Concert,103333,2000,Jeddah,6,2,Business Networking,No,Low,Public,Summer,2,5384,2025-02-17 12:57:42
+12,Exhibition,104685,4808,Medina,6,2,Community Engagement,No,Medium,Professionals,Fall,2,4177,2025-08-26 13:02:54
+13,Workshop,94767,2583,Jeddah,4,3,Community Engagement,No,Low,Students,Summer,10,4452,2025-01-08 08:48:01
+14,Networking Event,101645,4696,Mecca,9,1,Celebration,No,Medium,Professionals,Fall,1,2890,2025-04-13 21:32:56
+15,Concert,160112,3132,Medina,5,3,Entertainment,No,Medium,Public,Summer,8,1816,2025-07-04 06:21:48
+16,Workshop,162441,3828,Mecca,2,1,Business Networking,Yes,High,Public,Fall,4,9596,2025-09-04 15:21:55
+17,Wedding,219781,3865,Dammam,4,1,Business Networking,No,High,Public,Winter,5,3143,2025-07-28 17:27:22
+18,Wedding,110382,1869,Dammam,4,4,Community Engagement,No,High,Families,Winter,11,7870,2025-04-03 22:43:22
+19,Seminar,104848,4286,Tabuk,10,4,Showcase,No,Medium,Public,Fall,11,7192,2025-10-21 20:40:31
+20,Seminar,168005,3923,Al Khobar,11,6,Business Networking,Yes,High,Public,Spring,10,2687,2025-06-24 23:54:13
+21,Networking Event,35806,1023,Mecca,3,1,Education,Yes,High,Mixed,Spring,1,3137,2025-09-28 01:22:56
+22,Workshop,163175,4869,Riyadh,8,6,Celebration,Yes,Medium,Public,Summer,10,4609,2025-01-16 10:20:26
+23,Festival,16314,2503,Riyadh,7,4,Community Engagement,Yes,Low,Families,Spring,8,1750,2025-09-28 08:34:09
+24,Seminar,35332,1875,Mecca,9,4,Celebration,Yes,Medium,Families,Spring,8,7045,2025-05-08 16:55:39
+25,Exhibition,269214,4884,Abha,1,5,Community Engagement,Yes,Low,Mixed,Spring,10,1185,2025-07-22 22:51:16
+26,Networking Event,24826,956,Jeddah,4,3,Community Engagement,No,High,Public,Fall,1,9663,2025-06-11 05:26:00
+27,Workshop,121805,2177,Al Khobar,1,5,Education,Yes,Low,Students,Summer,11,1634,2025-01-28 20:10:07
+28,Exhibition,12723,1316,Tabuk,3,2,Celebration,No,Low,Mixed,Summer,9,2224,2025-01-23 10:20:09
+29,Seminar,269051,1170,Mecca,5,4,Education,No,High,Professionals,Winter,6,6066,2025-05-02 20:15:22
+30,Wedding,37933,4592,Riyadh,4,1,Education,No,Low,Students,Summer,1,3331,2025-07-08 14:07:36
+31,Concert,267467,4798,Riyadh,11,2,Community Engagement,No,Low,Families,Spring,12,7242,2025-01-03 10:25:22
+32,Workshop,71427,1430,Dammam,4,5,Education,No,High,Professionals,Spring,1,8445,2025-06-21 04:39:17
+33,Exhibition,175149,1711,Abha,12,6,Entertainment,No,Low,Mixed,Spring,5,7946,2025-01-14 19:41:06
+34,Concert,212836,3188,Abha,4,1,Showcase,No,High,Professionals,Summer,6,2521,2025-11-23 08:56:51
+35,Networking Event,49363,950,Abha,10,2,Celebration,No,Medium,Public,Fall,9,1025,2025-02-19 22:55:56
+36,Exhibition,59416,1358,Mecca,7,6,Business Networking,Yes,Low,Families,Fall,5,9354,2025-04-28 20:57:40
+37,Networking Event,282968,4300,Tabuk,4,1,Showcase,No,Medium,Public,Fall,9,4291,2025-12-10 19:16:31
+38,Seminar,212116,316,Medina,7,2,Showcase,No,Medium,Professionals,Winter,7,3291,2025-06-07 01:16:44
+39,Wedding,226203,4913,Jeddah,7,4,Showcase,Yes,High,Students,Spring,2,6903,2025-10-04 02:35:33
+40,Wedding,254054,2139,Riyadh,7,1,Education,Yes,Low,Students,Summer,2,3218,2025-03-04 15:11:52
+41,Festival,298874,276,Tabuk,6,3,Entertainment,No,Low,Mixed,Fall,2,3321,2025-03-05 05:50:46
+42,Conference,87471,4693,Mecca,1,2,Entertainment,Yes,Medium,Professionals,Spring,1,2490,2025-03-21 07:42:07
+43,Festival,78213,2033,Medina,4,4,Celebration,No,Low,Professionals,Spring,11,109,2025-01-23 21:31:28
+44,Conference,43903,82,Riyadh,4,5,Business Networking,No,Medium,Mixed,Winter,5,628,2025-05-21 03:25:14
+45,Exhibition,139914,3171,Mecca,2,5,Celebration,No,Medium,Mixed,Spring,2,9902,2025-03-28 14:41:50
+46,Seminar,209543,4186,Mecca,2,3,Celebration,No,Low,Families,Spring,12,2186,2025-04-08 14:36:23
+47,Wedding,66524,2365,Tabuk,12,4,Business Networking,Yes,High,Students,Spring,8,2225,2025-02-23 02:06:29
+48,Workshop,273288,715,Al Khobar,11,6,Showcase,Yes,High,Mixed,Summer,4,5340,2025-11-14 10:04:23
+49,Festival,115254,3839,Abha,7,5,Celebration,Yes,High,Students,Spring,11,9045,2025-06-08 21:50:55
+50,Festival,138259,1231,Tabuk,12,1,Celebration,No,High,Mixed,Winter,8,8575,2025-02-27 16:18:20
+51,Wedding,137951,3407,Dammam,10,3,Community Engagement,No,Medium,Students,Winter,6,1871,2025-09-13 17:30:02
+52,Festival,136112,1845,Al Khobar,7,6,Business Networking,No,Low,Students,Winter,5,477,2025-09-14 18:55:39
+53,Conference,258577,2584,Dammam,9,5,Celebration,Yes,High,Students,Fall,9,4073,2025-01-02 12:49:04
+54,Festival,183640,2480,Dammam,10,4,Business Networking,No,High,Mixed,Spring,6,4428,2025-09-27 01:26:49
+55,Conference,215495,4766,Dammam,8,3,Community Engagement,Yes,Medium,Public,Fall,1,3580,2025-12-11 18:35:31
+56,Conference,46469,3229,Medina,2,3,Showcase,No,Low,Professionals,Fall,8,5322,2025-01-27 23:47:56
+57,Festival,43253,1390,Abha,2,2,Community Engagement,Yes,High,Public,Fall,10,2466,2025-07-07 19:49:50
+58,Wedding,49999,815,Dammam,2,6,Education,No,Low,Students,Spring,7,206,2025-12-21 18:59:46
+59,Seminar,129119,723,Dammam,7,1,Entertainment,No,Low,Public,Fall,10,603,2025-07-19 06:05:54
+60,Exhibition,21076,4185,Medina,8,3,Entertainment,Yes,High,Mixed,Spring,4,7551,2025-08-31 16:50:10
+61,Conference,45660,1623,Dammam,1,3,Education,No,Low,Students,Spring,3,7365,2025-03-07 17:41:05
+62,Wedding,279315,4490,Tabuk,8,1,Entertainment,Yes,Low,Professionals,Winter,4,1584,2025-11-05 11:59:39
+63,Workshop,61357,1412,Abha,1,5,Business Networking,Yes,High,Students,Winter,9,8971,2025-12-20 01:48:48
+64,Festival,267988,863,Jeddah,12,1,Showcase,Yes,Medium,Mixed,Fall,10,9600,2025-09-25 19:35:08
+65,Festival,200628,2985,Abha,7,2,Business Networking,Yes,Medium,Mixed,Fall,8,3236,2025-12-16 19:02:20
+66,Conference,217626,2294,Abha,9,5,Community Engagement,No,Medium,Families,Summer,11,904,2025-08-19 11:44:34
+67,Networking Event,32705,1628,Tabuk,4,5,Business Networking,Yes,Low,Professionals,Spring,4,3601,2025-11-09 23:13:07
+68,Exhibition,116270,1965,Mecca,12,6,Showcase,Yes,Medium,Professionals,Spring,7,7239,2025-02-01 15:16:03
+69,Festival,102753,837,Jeddah,10,1,Entertainment,Yes,Low,Public,Winter,4,8453,2025-07-10 04:32:42
+70,Festival,68238,3742,Jeddah,9,5,Showcase,Yes,Medium,Mixed,Spring,7,4504,2025-01-26 03:48:03
+71,Wedding,185642,2503,Riyadh,2,3,Showcase,Yes,High,Public,Summer,5,1237,2025-05-23 11:05:09
+72,Conference,263189,1466,Abha,1,2,Community Engagement,No,Medium,Mixed,Winter,8,4717,2025-03-02 03:17:59
+73,Workshop,284820,4838,Tabuk,5,1,Entertainment,No,Low,Public,Spring,9,5101,2025-06-04 16:35:36
+74,Workshop,155569,2480,Al Khobar,8,5,Celebration,Yes,High,Students,Summer,11,2879,2025-06-30 19:52:20
+75,Workshop,106676,1413,Mecca,12,5,Celebration,Yes,Low,Public,Fall,4,2147,2025-03-10 09:51:23
+76,Networking Event,214292,1353,Dammam,8,2,Celebration,No,Low,Families,Fall,4,1323,2025-07-17 15:02:17
+77,Wedding,255218,3640,Tabuk,1,1,Celebration,No,Medium,Mixed,Winter,2,7745,2025-03-10 00:26:29
+78,Concert,58282,4439,Riyadh,11,3,Education,No,Low,Students,Fall,2,6699,2025-10-23 23:17:37
+79,Exhibition,48119,3009,Abha,2,3,Community Engagement,No,Low,Families,Fall,5,5996,2025-10-02 13:44:27
+80,Seminar,120700,993,Riyadh,9,1,Celebration,No,Medium,Families,Winter,10,1023,2025-07-24 22:21:06
+81,Wedding,270749,1821,Dammam,1,1,Business Networking,No,Medium,Families,Winter,12,3376,2025-06-20 17:15:12
+82,Festival,61665,2179,Tabuk,1,1,Education,Yes,High,Students,Winter,12,9527,2025-06-30 16:50:29
+83,Seminar,154798,3684,Riyadh,4,3,Celebration,Yes,High,Families,Summer,12,4543,2025-10-29 06:18:41
+84,Networking Event,72795,1298,Jeddah,11,5,Education,No,High,Families,Spring,12,5208,2025-09-04 07:07:34
+85,Conference,49970,1632,Medina,12,6,Celebration,No,Low,Mixed,Summer,5,9232,2025-06-19 12:00:31
+86,Exhibition,85926,2923,Tabuk,6,5,Celebration,Yes,Medium,Families,Winter,11,8879,2025-10-09 06:14:01
+87,Festival,274514,4600,Medina,10,4,Entertainment,No,Medium,Students,Winter,11,5834,2025-09-12 22:19:42
+88,Exhibition,198078,748,Jeddah,9,6,Business Networking,Yes,High,Students,Spring,10,2046,2025-02-07 01:27:26
+89,Exhibition,156962,3348,Medina,8,5,Showcase,Yes,Low,Mixed,Winter,1,5632,2025-02-22 13:15:35
+90,Wedding,258765,3204,Al Khobar,4,6,Celebration,Yes,Low,Mixed,Spring,9,950,2025-01-31 14:05:10
+91,Exhibition,238774,4146,Al Khobar,12,4,Celebration,Yes,High,Professionals,Spring,3,5203,2025-12-17 18:42:25
+92,Festival,242536,613,Mecca,6,1,Celebration,Yes,High,Professionals,Winter,11,8318,2025-02-05 15:49:26
+93,Exhibition,266610,1838,Abha,7,3,Community Engagement,No,Low,Mixed,Spring,7,8983,2025-04-13 09:32:54
+94,Wedding,274354,2816,Riyadh,4,2,Education,No,High,Professionals,Summer,12,5363,2025-08-09 07:21:48
+95,Networking Event,97115,4548,Al Khobar,1,6,Business Networking,No,Medium,Public,Spring,2,8925,2025-08-25 22:24:32
+96,Exhibition,122985,2976,Riyadh,4,2,Entertainment,Yes,Medium,Public,Fall,4,5563,2025-10-21 16:22:24
+97,Conference,83477,131,Jeddah,3,5,Community Engagement,Yes,High,Families,Spring,7,4056,2025-07-30 03:35:36
+98,Networking Event,83095,4656,Medina,9,5,Community Engagement,Yes,High,Mixed,Winter,4,2117,2025-09-29 22:38:19
+99,Networking Event,33695,1091,Dammam,7,5,Education,Yes,Medium,Families,Fall,6,9181,2025-06-16 22:18:23
+100,Exhibition,248249,4880,Medina,6,3,Community Engagement,Yes,High,Families,Spring,2,4682,2025-04-08 00:53:40
+101,Seminar,186048,3835,Abha,3,1,Entertainment,No,Low,Mixed,Spring,6,5173,2025-05-05 01:00:54
+102,Wedding,194978,2185,Dammam,11,6,Showcase,Yes,Low,Families,Fall,2,4951,2025-12-19 04:24:34
+103,Exhibition,256845,4617,Jeddah,9,4,Business Networking,Yes,Low,Professionals,Fall,1,9694,2025-03-16 07:44:08
+104,Wedding,68468,1652,Tabuk,4,6,Showcase,No,High,Public,Summer,6,7054,2025-10-27 09:46:52
+105,Exhibition,220035,2246,Medina,2,2,Celebration,No,Medium,Mixed,Winter,8,4098,2025-05-27 14:15:25
+106,Workshop,200044,1689,Tabuk,11,6,Community Engagement,No,High,Mixed,Winter,2,2615,2025-01-28 18:12:37
+107,Exhibition,20385,4680,Al Khobar,10,3,Business Networking,Yes,Low,Public,Summer,11,567,2025-08-26 12:26:07
+108,Conference,277234,3946,Medina,8,3,Community Engagement,Yes,High,Mixed,Summer,8,5108,2025-05-04 19:17:40
+109,Workshop,61889,2256,Jeddah,12,6,Entertainment,Yes,Low,Mixed,Spring,4,2077,2025-11-18 05:48:27
+110,Concert,75688,4693,Medina,10,3,Community Engagement,Yes,High,Students,Summer,9,2514,2025-02-14 09:49:40
+111,Conference,173773,2397,Abha,2,2,Entertainment,Yes,High,Public,Spring,11,166,2025-04-28 14:07:48
+112,Festival,174068,3104,Riyadh,1,5,Business Networking,Yes,Low,Mixed,Winter,5,908,2025-10-16 06:47:29
+113,Exhibition,297939,280,Riyadh,1,4,Entertainment,Yes,Medium,Professionals,Summer,10,7224,2025-10-21 20:52:34
+114,Festival,199294,1351,Al Khobar,10,3,Celebration,Yes,Low,Students,Fall,3,1920,2025-07-09 03:40:22
+115,Concert,257092,4561,Tabuk,11,6,Community Engagement,Yes,Low,Families,Fall,11,7902,2025-03-09 01:57:54
+116,Conference,61231,223,Tabuk,3,1,Education,No,Medium,Families,Fall,10,2923,2025-09-13 01:50:24
+117,Exhibition,143594,408,Dammam,2,3,Entertainment,No,High,Professionals,Fall,2,4416,2025-04-16 03:31:32
+118,Seminar,181650,3664,Tabuk,8,1,Entertainment,No,Medium,Families,Summer,4,3630,2025-04-17 01:39:42
+119,Wedding,126848,1446,Medina,1,5,Celebration,No,Medium,Mixed,Spring,3,3589,2025-09-08 16:03:46
+120,Festival,58423,2462,Dammam,4,5,Showcase,Yes,Medium,Mixed,Summer,8,9300,2025-04-24 11:08:13
+121,Conference,264134,4251,Jeddah,12,6,Business Networking,Yes,High,Families,Spring,3,2511,2025-01-24 22:30:40
+122,Workshop,88504,4649,Dammam,5,3,Business Networking,Yes,Low,Mixed,Spring,6,7843,2025-09-19 13:50:57
+123,Networking Event,41039,2933,Tabuk,4,1,Community Engagement,No,Low,Professionals,Fall,4,4014,2025-02-20 17:32:37
+124,Conference,157977,1256,Riyadh,1,1,Showcase,No,Medium,Families,Winter,5,895,2025-06-13 08:21:26
+125,Wedding,188489,3875,Mecca,12,5,Showcase,No,High,Mixed,Fall,4,5745,2025-07-27 03:10:00
+126,Concert,146387,1112,Al Khobar,10,6,Business Networking,No,Low,Professionals,Winter,3,9304,2025-09-23 03:11:49
+127,Seminar,241137,4922,Jeddah,5,6,Business Networking,No,Low,Professionals,Spring,5,1260,2025-03-11 20:24:09
+128,Wedding,14731,4074,Riyadh,11,2,Celebration,No,High,Public,Winter,1,5559,2025-02-14 16:46:09
+129,Workshop,131264,2048,Medina,2,1,Education,No,High,Mixed,Fall,4,7433,2025-02-27 14:23:17
+130,Workshop,165770,4792,Al Khobar,1,5,Showcase,Yes,Medium,Public,Fall,8,3114,2025-12-08 09:16:29
+131,Networking Event,240842,3336,Dammam,8,1,Showcase,No,Medium,Professionals,Spring,5,5474,2025-09-22 04:59:35
+132,Seminar,59926,558,Riyadh,8,5,Entertainment,No,Medium,Mixed,Fall,9,6128,2025-10-25 23:47:58
+133,Workshop,40777,4999,Tabuk,3,3,Showcase,No,High,Public,Summer,6,7079,2025-08-22 04:46:02
+134,Wedding,71041,1983,Medina,6,2,Entertainment,Yes,Low,Students,Spring,6,5902,2025-05-28 10:47:13
+135,Conference,38085,3439,Medina,7,1,Entertainment,No,Medium,Public,Summer,8,2060,2025-07-27 03:03:19
+136,Seminar,38998,1759,Abha,6,2,Showcase,Yes,High,Families,Winter,8,8374,2025-07-13 08:01:57
+137,Concert,11968,3311,Jeddah,9,6,Showcase,No,High,Professionals,Spring,1,5907,2025-04-20 20:49:32
+138,Concert,134922,3813,Mecca,1,3,Education,No,Low,Families,Spring,6,7574,2025-05-23 22:41:07
+139,Workshop,122001,3004,Jeddah,11,4,Entertainment,Yes,Medium,Students,Fall,3,5712,2025-04-04 12:48:18
+140,Workshop,171238,1753,Tabuk,2,1,Entertainment,Yes,Medium,Families,Fall,1,5842,2025-11-21 17:39:06
+141,Concert,212539,2016,Jeddah,8,4,Showcase,Yes,High,Public,Winter,12,578,2025-01-06 09:58:00
+142,Networking Event,171642,2746,Medina,2,2,Celebration,Yes,Medium,Public,Fall,1,9573,2025-11-17 19:13:27
+143,Networking Event,219618,3848,Mecca,8,3,Community Engagement,No,Medium,Students,Spring,6,5042,2025-01-08 20:45:29
+144,Networking Event,57117,4064,Riyadh,10,4,Showcase,No,Medium,Families,Spring,7,8371,2025-05-22 01:17:34
+145,Concert,217732,1604,Riyadh,3,2,Celebration,Yes,Low,Professionals,Summer,4,4634,2025-11-21 05:07:54
+146,Concert,75548,3438,Mecca,2,5,Education,Yes,Medium,Families,Winter,9,6312,2025-12-03 17:10:34
+147,Seminar,292432,4011,Abha,9,1,Business Networking,Yes,High,Students,Fall,1,3142,2025-11-20 19:28:21
+148,Seminar,248652,4291,Tabuk,11,3,Education,Yes,High,Mixed,Fall,4,5879,2025-09-17 02:16:13
+149,Networking Event,187359,772,Jeddah,11,5,Celebration,Yes,Low,Families,Spring,12,2768,2025-11-18 18:27:14
+150,Festival,143284,3064,Tabuk,2,2,Entertainment,No,High,Mixed,Winter,11,5272,2025-02-03 06:22:32
+151,Networking Event,154701,486,Dammam,5,6,Education,Yes,High,Professionals,Summer,7,660,2025-05-07 11:24:53
+152,Conference,59630,3604,Dammam,6,6,Showcase,Yes,Low,Public,Summer,4,7523,2025-04-23 21:34:52
+153,Networking Event,275163,4139,Dammam,5,1,Entertainment,Yes,Medium,Mixed,Winter,6,8590,2025-03-01 22:55:21
+154,Networking Event,18139,2549,Medina,12,4,Community Engagement,Yes,Low,Professionals,Summer,8,5816,2025-02-11 11:48:29
+155,Wedding,96894,4155,Mecca,11,1,Entertainment,Yes,Low,Mixed,Summer,5,6272,2025-10-08 01:29:24
+156,Festival,268937,3776,Jeddah,12,6,Education,Yes,Medium,Students,Summer,12,7111,2025-01-25 12:41:35
+157,Conference,15659,2324,Jeddah,5,4,Education,Yes,Low,Public,Summer,8,6340,2025-08-06 19:52:25
+158,Concert,201863,1150,Abha,1,4,Showcase,No,High,Mixed,Fall,1,8076,2025-12-15 21:06:10
+159,Networking Event,49441,2893,Al Khobar,11,1,Entertainment,Yes,Medium,Families,Summer,3,6507,2025-03-23 05:13:03
+160,Concert,100800,2653,Jeddah,1,6,Education,Yes,High,Public,Spring,8,1769,2025-04-01 20:02:42
+161,Wedding,282050,2723,Tabuk,7,5,Celebration,No,High,Professionals,Winter,10,3627,2025-08-02 17:28:31
+162,Wedding,256282,2599,Abha,4,5,Celebration,Yes,Low,Families,Spring,1,245,2025-04-17 07:26:04
+163,Wedding,288760,1075,Riyadh,10,1,Education,No,High,Students,Spring,11,6319,2025-11-23 20:33:52
+164,Conference,200469,2982,Abha,10,4,Business Networking,Yes,Medium,Professionals,Summer,4,2767,2025-04-18 02:22:18
+165,Conference,78429,2002,Al Khobar,11,2,Celebration,No,High,Families,Summer,11,5387,2025-07-27 08:06:15
+166,Networking Event,286939,4103,Mecca,11,5,Community Engagement,No,Low,Professionals,Fall,7,4191,2025-02-15 12:55:39
+167,Networking Event,289836,4685,Dammam,2,5,Celebration,No,High,Mixed,Winter,8,4278,2025-07-30 23:36:29
+168,Seminar,62229,1445,Medina,10,3,Business Networking,Yes,High,Families,Spring,4,6932,2025-05-23 15:47:48
+169,Workshop,182343,1457,Jeddah,8,3,Showcase,No,Medium,Students,Spring,10,4779,2025-03-08 01:30:41
+170,Seminar,162768,3727,Jeddah,2,5,Entertainment,No,Low,Mixed,Spring,4,5534,2025-04-21 11:10:28
+171,Conference,297748,4053,Jeddah,11,1,Celebration,Yes,Low,Public,Summer,9,432,2025-09-25 13:06:33
+172,Exhibition,148870,377,Abha,9,2,Community Engagement,No,Low,Students,Spring,5,4941,2025-09-01 19:30:50
+173,Exhibition,88847,1751,Tabuk,9,6,Education,Yes,High,Professionals,Spring,1,126,2025-02-09 12:39:56
+174,Networking Event,136939,860,Mecca,7,5,Education,No,High,Mixed,Summer,7,5371,2025-10-25 00:06:48
+175,Networking Event,81163,2503,Tabuk,4,5,Business Networking,Yes,Medium,Professionals,Fall,12,9907,2025-04-19 13:07:44
+176,Concert,74365,1382,Jeddah,9,1,Entertainment,Yes,High,Mixed,Spring,8,3454,2025-02-15 08:31:02
+177,Seminar,102026,4656,Abha,3,6,Showcase,Yes,High,Families,Summer,3,4445,2025-04-10 14:02:47
+178,Seminar,86957,3552,Dammam,5,2,Entertainment,No,Low,Students,Fall,12,6929,2025-05-03 19:57:01
+179,Wedding,197320,4184,Tabuk,1,5,Celebration,Yes,Medium,Public,Winter,7,306,2025-11-15 17:23:21
+180,Wedding,19015,4871,Al Khobar,8,5,Community Engagement,Yes,High,Public,Fall,9,2825,2025-12-08 19:42:43
+181,Wedding,262938,540,Mecca,4,2,Entertainment,Yes,Low,Professionals,Winter,3,8026,2025-11-24 06:20:44
+182,Networking Event,165820,369,Dammam,5,4,Community Engagement,No,Low,Mixed,Fall,5,7251,2025-09-14 08:43:37
+183,Exhibition,258915,4716,Tabuk,10,5,Celebration,Yes,Medium,Public,Spring,4,8045,2025-11-12 07:38:15
+184,Festival,189865,709,Abha,2,6,Business Networking,No,Medium,Students,Fall,12,7610,2025-11-05 19:27:39
+185,Conference,161790,4908,Mecca,10,6,Community Engagement,No,Medium,Students,Winter,6,2618,2025-02-10 19:22:54
+186,Seminar,18220,697,Dammam,8,2,Showcase,Yes,High,Families,Fall,5,2292,2025-12-27 19:42:16
+187,Wedding,288851,4754,Mecca,2,6,Entertainment,No,Medium,Public,Winter,12,9953,2025-04-05 05:51:41
+188,Festival,125689,92,Mecca,10,3,Showcase,No,Medium,Families,Winter,3,6571,2025-11-14 06:05:50
+189,Seminar,255786,616,Riyadh,12,1,Community Engagement,No,Medium,Public,Winter,3,2001,2025-05-30 10:22:11
+190,Wedding,107619,4732,Abha,11,4,Community Engagement,No,Medium,Public,Summer,8,2847,2025-08-07 17:51:27
+191,Networking Event,29118,2782,Jeddah,4,1,Community Engagement,No,Medium,Families,Winter,1,3051,2025-06-25 07:51:21
+192,Concert,28359,3930,Mecca,3,1,Showcase,No,Low,Professionals,Fall,6,1387,2025-03-05 02:25:58
+193,Wedding,83719,3670,Dammam,5,6,Showcase,Yes,Medium,Mixed,Fall,4,7171,2025-07-31 17:25:15
+194,Conference,51601,1111,Abha,1,6,Showcase,No,Medium,Students,Winter,12,5646,2025-06-03 03:16:32
+195,Exhibition,155043,4758,Mecca,9,1,Community Engagement,Yes,Medium,Public,Summer,6,6952,2025-06-15 01:11:13
+196,Workshop,220889,4137,Dammam,3,2,Entertainment,No,Low,Families,Winter,9,4207,2025-12-04 07:00:18
+197,Concert,286611,769,Riyadh,1,3,Business Networking,Yes,High,Public,Summer,9,3926,2025-12-29 10:14:09
+198,Exhibition,31545,4032,Mecca,1,6,Business Networking,No,High,Students,Winter,7,3213,2025-11-10 12:46:47
+199,Exhibition,187475,2596,Mecca,10,1,Entertainment,No,Low,Families,Fall,7,6422,2025-02-24 11:31:31
+200,Seminar,157513,3221,Al Khobar,11,2,Business Networking,No,Medium,Families,Winter,7,7883,2025-03-24 02:39:16
